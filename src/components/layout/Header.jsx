@@ -9,38 +9,37 @@ import landIcon from "../../assets/images/land.png";
 import megaphoneIcon from "../../assets/images/megaphone.png";
 import bannerThumb from "../../assets/images/04.jpg";
 
-const siteUrl = "https://www.siddhiconstructions.com";
 
 const megaMenuProjects = [
   {
     title: "Commercial & Institutional",
     desc: "Our commercial and institutional projects combine modern architectural aesthetics with functional integrity, providing state-of-the-art office spaces.",
     icon: skylineIcon,
-    href: `${siteUrl}/commercial-institutional`,
+    href: "/commercial-institutional",
   },
   {
     title: "Industrial Construction",
     desc: "We specialize in high-stakes industrial infrastructure, delivering robust distillery units and specialized manufacturing facilities designed.",
     icon: constructionIcon,
-    href: `${siteUrl}/industrial-construction`,
+    href: "/not-implemented/industrial-construction",
   },
   {
     title: "Residential",
     desc: "We craft premium living environments that prioritize superior craftsmanship for generations to come in the heart of Surat.",
     icon: residentialIcon,
-    href: `${siteUrl}/residential`,
+    href: "/not-implemented/residential",
   },
   {
     title: "Developer",
     desc: "As a visionary developer established in 1986, we handle everything from raw land transformation to the delivery of commercial hubs.",
     icon: landIcon,
-    href: `${siteUrl}/developer`,
+    href: "/developer",
   },
   {
     title: "Ongoing",
     desc: "Explore our upcoming landmark developments that will define the future of Gujarat’s skyline through innovative civil engineering.",
     icon: megaphoneIcon,
-    href: `${siteUrl}/ongoing`,
+    href: "/not-implemented/ongoing",
   },
 ];
 
@@ -136,22 +135,19 @@ const drawerMenu = [
     children: [
       {
         label: "Industrial Construction",
-        href: `${siteUrl}/industrial-construction`,
-        external: true,
+        href: "/not-implemented/industrial-construction",
       },
       {
         label: "Commercial & Institutional",
-        href: `${siteUrl}/commercial-institutional`,
-        external: true,
+        href: "/commercial-institutional",
       },
-      { label: "Residential", href: `${siteUrl}/residential`, external: true },
-      { label: "Ongoing", href: `${siteUrl}/ongoing`, external: true },
-      { label: "Developer", href: `${siteUrl}/developer`, external: true },
+      { label: "Residential", href: "/not-implemented/residential" },
+      { label: "Ongoing", href: "/not-implemented/ongoing" },
+      { label: "Developer", href: "/developer" },
     ],
   },
-  { id: "career", label: "Career", href: `${siteUrl}/careers`, external: true },
-  { id: "video", label: "Video", href: `${siteUrl}/video`, external: true },
-  { id: "contact", label: "Contact Us", href: "/home#contact" },
+  { id: "career", label: "Career", href: "/careers" },
+  { id: "contact", label: "Contact Us", href: "/contact" },
 ];
 
 export default function Header() {
@@ -433,11 +429,9 @@ export default function Header() {
                   <div className="mega-menu-inner">
                     <div className="mega-menu-col">
                       {megaMenuProjects.slice(0, 3).map((item) => (
-                        <a
+                        <Link
                           key={item.title}
-                          href={item.href}
-                          target="_blank"
-                          rel="noreferrer"
+                          to={item.href}
                           className="single-service-menu"
                         >
                           <div className="menu-icon">
@@ -447,17 +441,15 @@ export default function Header() {
                             <h5 className="menu-title">{item.title}</h5>
                             <p className="menu-details">{item.desc}</p>
                           </div>
-                        </a>
+                        </Link>
                       ))}
                     </div>
 
                     <div className="mega-menu-col">
                       {megaMenuProjects.slice(3).map((item) => (
-                        <a
+                        <Link
                           key={item.title}
-                          href={item.href}
-                          target="_blank"
-                          rel="noreferrer"
+                          to={item.href}
                           className="single-service-menu"
                         >
                           <div className="menu-icon">
@@ -467,12 +459,12 @@ export default function Header() {
                             <h5 className="menu-title">{item.title}</h5>
                             <p className="menu-details">{item.desc}</p>
                           </div>
-                        </a>
+                        </Link>
                       ))}
 
                       {/* Start Your Project Right CTA Card */}
-                      <Link
-                        to="/home#contact"
+                        <Link
+                          to="/contact"
                         className="single-service-menu free-consultation-card"
                       >
                         <div className="menu-info">
@@ -500,52 +492,22 @@ export default function Header() {
               </li>
 
               <li className="nav-item">
-                <Link className="nav-link" to="/home#clients">
+                <Link className="nav-link" to="/our-clients">
                   Clients
                 </Link>
               </li>
 
               <li className="nav-item">
-                <a
-                  className="nav-link"
-                  href={`${siteUrl}/careers`}
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <Link className="nav-link" to="/careers">
                   Career
-                </a>
+                </Link>
               </li>
 
-              <li className="nav-item has-dropdown">
-                <Link className="nav-link" to="/home#awards">
-                  Media <Chevron />
-                </Link>
-                <ul className="nav-dropdown">
-                  <li>
-                    <a
-                      href={`${siteUrl}/video`}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      Video Gallery
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href={`${siteUrl}/gallery`}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      Image Gallery
-                    </a>
-                  </li>
-                </ul>
-              </li>
             </ul>
           </nav>
 
           <div className="header-end">
-            <Link className="btn-primary contact-btn" to="/home#contact">
+            <Link className="btn-primary contact-btn" to="/contact">
               Contact Us
             </Link>
             <button

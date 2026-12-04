@@ -1,5 +1,6 @@
 import Reveal from '../common/Reveal.jsx'
 import SectionLabel from '../common/SectionLabel.jsx'
+import { Link } from 'react-router'
 
 import clientWaaree from '../../assets/images/client-hiraare.png'
 import clientTata from '../../assets/images/client-tata.webp'
@@ -52,14 +53,12 @@ export default function ClientsSection() {
             <SectionLabel>Our Clients</SectionLabel>
             <h2 className="section-title">TRUSTED BY OUR CLIENTS</h2>
           </div>
-          <a
-            href="https://www.siddhiconstructions.com/our-clients"
-            target="_blank"
-            rel="noreferrer"
+          <Link
+            to="/our-clients"
             className="btn-primary"
           >
             View More Clients
-          </a>
+          </Link>
         </Reveal>
 
         {/* 6-column grid of 18 client cards, 150px high as in the reference */}
@@ -101,13 +100,13 @@ export default function ClientsSection() {
                 excellence since 1986. From high-value industrial plants to premium residential
                 hubs, our team is ready to turn your vision into a robust structural reality.
               </p>
-              <a
-                href="mailto:hr@siddhiconstructions.com"
+              <Link
+                to="/contact"
                 className="btn-primary cta-btn"
               >
                 Contact Us
                 <span className="btn-arrow-sym" aria-hidden="true">↗</span>
-              </a>
+              </Link>
             </div>
           </div>
         </Reveal>

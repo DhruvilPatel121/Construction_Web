@@ -1,5 +1,6 @@
 import Reveal from '../common/Reveal.jsx'
 import SectionLabel from '../common/SectionLabel.jsx'
+import { Link } from 'react-router'
 import serviceBg from '../../assets/images/service-background.webp'
 import icon11 from '../../assets/images/11.svg'
 import icon12 from '../../assets/images/12.svg'
@@ -69,10 +70,10 @@ export default function ServicesSection() {
                 <p className="center-banner-text">
                   With a legacy of excellence since 1986, Siddhi Constructions provides high-value civil engineering and infrastructure solutions in Surat, Gujarat.
                 </p>
-                <a href="#contact" className="btn-primary center-contact-btn">
+                <Link to="/contact" className="btn-primary center-contact-btn">
                   Contact Us
                   <span className="btn-arrow-sym" aria-hidden="true">↗</span>
-                </a>
+                </Link>
               </div>
             </div>
           </Reveal>

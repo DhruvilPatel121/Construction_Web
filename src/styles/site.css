@@ -20,6 +20,622 @@
   --section-gap: 120px;
 }
 
+/* Contact page */
+.contact-page__intro {
+  padding: 120px 0;
+  background: #f2efec;
+}
+
+.contact-page__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 30px;
+  align-items: center;
+}
+
+.contact-page__details {
+  min-width: 0;
+}
+
+.contact-page__eyebrow {
+  margin: 0 0 14px;
+  color: #df302b;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.contact-page__details h1 {
+  max-width: 620px;
+  margin: 0;
+  color: #101114;
+  font-size: clamp(34px, 3vw, 48px);
+  line-height: 1.08;
+  font-weight: 700;
+}
+
+.contact-page__description {
+  max-width: 620px;
+  margin: 24px 0 38px;
+  color: #68717c;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.contact-page__cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.contact-page__card {
+  min-height: 225px;
+  padding: 32px 28px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.contact-page__card--wide {
+  grid-column: 1 / -1;
+  min-height: 224px;
+}
+
+.contact-page__card img {
+  display: block;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 20px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.contact-page__card h2 {
+  margin: 0 0 18px;
+  color: #101114;
+  font-size: 21px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.contact-page__card-content {
+  display: grid;
+  gap: 7px;
+}
+
+.contact-page__card-content a {
+  color: #68717c;
+  font-size: 15px;
+  line-height: 1.45;
+  text-decoration: none;
+}
+
+.contact-page__card-content a:hover,
+.contact-page__card-content a:focus-visible {
+  color: #df302b;
+}
+
+.contact-page__form {
+  padding: 60px;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.contact-page__form h2 {
+  margin: 0 0 30px;
+  color: #101114;
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.contact-page__form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.contact-page__form label {
+  display: block;
+  margin-bottom: 18px;
+}
+
+.contact-page__form input,
+.contact-page__form textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  outline: none;
+  background: #f5f5f5;
+  color: #101114;
+  font: inherit;
+  font-size: 15px;
+  line-height: 1.45;
+  transition: border-color 220ms ease, background-color 220ms ease, box-shadow 220ms ease;
+}
+
+.contact-page__form input {
+  min-height: 45px;
+  padding: 0 14px;
+}
+
+.contact-page__form textarea {
+  min-height: 135px;
+  padding: 14px;
+  resize: vertical;
+}
+
+.contact-page__form input::placeholder,
+.contact-page__form textarea::placeholder {
+  color: #68717c;
+  opacity: 1;
+}
+
+.contact-page__form input:focus,
+.contact-page__form textarea:focus {
+  border-color: #df302b;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(223, 48, 43, 0.12);
+}
+
+.contact-page__form input:user-invalid,
+.contact-page__form textarea:user-invalid {
+  border-color: #df302b;
+}
+
+.contact-page__form .btn-primary {
+  min-width: 154px;
+  border: 0;
+  cursor: pointer;
+}
+
+.contact-page__map {
+  padding: 0 0 120px;
+  background: #f2efec;
+}
+
+.contact-page__map-frame {
+  height: 450px;
+  overflow: hidden;
+  border-radius: 0;
+}
+
+.contact-page__map-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.our-clients-content {
+  padding: 120px 0 0;
+  background: var(--color-bg-paper);
+}
+
+.our-clients-heading {
+  margin: 0 auto 56px;
+  text-align: center;
+}
+
+.our-clients-heading .section-label {
+  justify-content: center;
+}
+
+.our-clients-heading h1 {
+  margin: 14px auto 0;
+  color: var(--color-heading);
+  font-size: clamp(34px, 3vw, 48px);
+  line-height: 1.12;
+  font-weight: 700;
+}
+
+.our-clients-page .our-clients-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 120px;
+}
+
+.our-clients-page .our-clients-grid .client-brand-card {
+  height: 166px;
+  padding: 14px 12px;
+  border-radius: 10px;
+}
+
+.our-clients-page .our-clients-grid .client-logo-wrapper img {
+  max-width: 82%;
+  max-height: 112px;
+}
+
+@media (max-width: 1100px) {
+  .our-clients-page .our-clients-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .our-clients-content {
+    padding-top: 80px;
+  }
+
+  .our-clients-heading {
+    margin-bottom: 36px;
+  }
+
+  .our-clients-heading h1 {
+    font-size: 34px;
+  }
+
+  .our-clients-page .our-clients-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 80px;
+  }
+
+  .our-clients-page .our-clients-grid .client-brand-card {
+    height: 130px;
+    padding: 10px 8px;
+  }
+
+  .our-clients-page .our-clients-grid .client-logo-wrapper img {
+    max-height: 88px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .contact-page__form {
+    padding: 42px;
+  }
+}
+
+@media (max-width: 900px) {
+  .contact-page__intro {
+    padding: 80px 0;
+  }
+
+  .contact-page__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-page__details h1,
+  .contact-page__description {
+    max-width: 760px;
+  }
+
+  .contact-page__form {
+    width: 100%;
+  }
+
+  .contact-page__map {
+    padding-bottom: 80px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-page__intro {
+    padding: 64px 0;
+  }
+
+  .contact-page__details h1 {
+    font-size: 34px;
+  }
+
+  .contact-page__description {
+    margin-bottom: 28px;
+  }
+
+  .contact-page__cards,
+  .contact-page__form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-page__card--wide {
+    grid-column: auto;
+  }
+
+  .contact-page__card,
+  .contact-page__card--wide {
+    min-height: 0;
+  }
+
+  .contact-page__form {
+    padding: 32px 22px;
+  }
+
+  .contact-page__form h2 {
+    font-size: 28px;
+  }
+
+  .contact-page__map-frame {
+    height: 320px;
+  }
+}
+
+/* Careers page */
+.careers-page section {
+  overflow: hidden;
+}
+
+.careers-intro {
+  padding: 112px 0 96px;
+}
+
+.careers-intro .site-container {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+  gap: 70px;
+  align-items: end;
+}
+
+.careers-intro__copy h2,
+.careers-section-heading h2 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.15;
+}
+
+.careers-intro__copy p {
+  max-width: 650px;
+  margin: 22px 0 0;
+  color: var(--color-body);
+  line-height: 1.8;
+}
+
+.careers-intro__contacts {
+  display: grid;
+  gap: 28px;
+}
+
+.careers-intro__contacts h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.careers-intro__contacts p {
+  margin: 0;
+  color: var(--color-body);
+  line-height: 1.7;
+}
+
+.careers-intro__contacts a {
+  color: inherit;
+  transition: color .25s ease;
+}
+
+.careers-intro__contacts a:hover {
+  color: var(--color-primary);
+}
+
+.careers-benefits,
+.careers-vacancy {
+  padding: 80px 0 120px;
+}
+
+.careers-section-heading {
+  position: relative;
+  margin-bottom: 52px;
+}
+
+.careers-section-heading .section-label,
+.careers-section-heading > p {
+  position: relative;
+  z-index: 1;
+}
+
+.careers-section-heading h2 {
+  position: relative;
+  z-index: 1;
+  font-size: clamp(32px, 4vw, 48px);
+}
+
+.careers-bg-title {
+  position: absolute;
+  top: -30px;
+  left: 0;
+  color: rgba(19, 19, 19, .035);
+  font-size: clamp(72px, 10vw, 150px);
+  font-weight: 800;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.careers-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.careers-benefit {
+  position: relative;
+  min-height: 300px;
+  padding: 30px 26px;
+  border-radius: 8px;
+  background: #fff;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.careers-benefit:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(20, 20, 20, .09);
+}
+
+.careers-benefit__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 22px;
+}
+
+.careers-benefit__icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.careers-benefit__number {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.careers-benefit h3,
+.careers-vacancy-card h3 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.careers-benefit p,
+.careers-vacancy-card p {
+  margin: 13px 0 0;
+  color: var(--color-body);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.careers-vacancy {
+  padding-top: 0;
+}
+
+.careers-connection-status {
+  margin: 0 0 34px;
+  color: #64809a;
+  font-size: 13px;
+}
+
+.careers-vacancy-card {
+  display: grid;
+  grid-template-columns: 70px minmax(0, 1fr);
+  gap: 20px;
+  width: min(100%, 440px);
+  padding: 30px;
+  border-radius: 8px;
+  background: #fff;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.careers-vacancy-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 30px rgba(20, 20, 20, .09);
+}
+
+.careers-vacancy-card__number {
+  color: var(--color-primary);
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.careers-vacancy-card h3 a {
+  color: inherit;
+  transition: color .25s ease;
+}
+
+.careers-vacancy-card h3 a:hover {
+  color: var(--color-primary);
+}
+
+.careers-vacancy-card__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 22px;
+  padding: 0 24px;
+  border-radius: 4px;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+  transition: background .25s ease, transform .25s ease;
+}
+
+.careers-vacancy-card__button:hover {
+  background: var(--color-primary-hover);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .careers-intro .site-container {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .careers-benefit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .careers-intro,
+  .careers-benefits,
+  .careers-vacancy {
+    padding: 72px 0;
+  }
+
+  .careers-benefit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .careers-vacancy-card {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .careers-bg-title {
+    top: -10px;
+    font-size: 74px;
+  }
+}
+
+/* Commercial & Institutional project listing. */
+.commercial-projects-page { background: var(--color-bg-paper); }
+.commercial-projects-content { width: min(calc(100% - 64px), 1416px); margin: 0 auto; padding: 52px 0 120px; }
+.commercial-project-tabs { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 44px; margin-bottom: 38px; }
+.commercial-project-tabs a { color: #131313; font-family: var(--font-main); font-size: 16px; font-weight: 700; line-height: 1.3; text-transform: uppercase; transition: color .25s ease; }
+.commercial-project-tabs a:hover, .commercial-project-tabs a.is-active { color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; }
+.commercial-projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; position: relative; }
+.commercial-projects-status { position: absolute; top: -18px; left: 0; margin: 0; color: #59799f; font-size: 15px; }
+.commercial-project-card { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); align-items: center; gap: 30px; min-height: 378px; padding: 20px; overflow: hidden; border-radius: 10px; background: #fff; }
+.commercial-project-card__image-link { display: block; height: 350px; overflow: hidden; border-radius: 10px; }
+.commercial-project-card__image-link img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.commercial-project-card:hover .commercial-project-card__image-link img { transform: scale(1.05); }
+.commercial-project-card__content { display: flex; min-width: 0; min-height: 338px; padding: 25px 0 30px; flex-direction: column; align-items: flex-start; }
+.commercial-project-card__title-link { color: #131313; }
+.commercial-project-card__title-link:hover { color: var(--color-primary); }
+.commercial-project-card h2 { margin: 0 0 14px; color: inherit; font-family: var(--font-heading); font-size: 23px; font-weight: 800; line-height: 1.25; }
+.commercial-project-card p { display: -webkit-box; margin: 0 0 30px; overflow: hidden; color: #6b6b6b; font-size: 15px; line-height: 1.75; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+.commercial-project-card__category { margin-top: auto; color: #131313; font-size: 16px; font-weight: 700; line-height: 1.3; }
+.commercial-project-card__button { min-height: 50px; margin-top: 26px; padding: 0 26px; }
+.commercial-project-card__button span { margin-left: 8px; font-size: 20px; line-height: 1; }
+.unavailable-page__content { width: min(calc(100% - 64px), 900px); margin: 0 auto; padding: 110px 0 140px; text-align: center; }
+.unavailable-page__content h1 { margin-bottom: 18px; font-family: var(--font-heading); font-size: 42px; color: var(--color-heading); }
+.unavailable-page__content p { margin: 0 auto 32px; color: var(--color-body); font-size: 17px; }
+
+@media (max-width: 1399px) { .commercial-project-card { grid-template-columns: minmax(0, 48%) minmax(0, 1fr); gap: 24px; } }
+@media (max-width: 1199px) {
+  .commercial-projects-content { width: min(calc(100% - 40px), 720px); padding-top: 45px; }
+  .commercial-projects-grid { grid-template-columns: 1fr; }
+  .commercial-project-card { grid-template-columns: minmax(0, 300px) minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .commercial-projects-content { width: min(calc(100% - 32px), 520px); padding: 30px 0 80px; }
+  .commercial-project-tabs { justify-content: flex-start; gap: 16px 24px; margin-bottom: 30px; }
+  .commercial-project-tabs a { font-size: 13px; }
+  .commercial-project-card { grid-template-columns: 1fr; gap: 20px; min-height: 0; padding: 16px; }
+  .commercial-project-card__image-link { height: auto; aspect-ratio: 1.15; }
+  .commercial-project-card__content { min-height: 0; padding: 0 4px 10px; }
+  .commercial-project-card h2 { font-size: 21px; }
+  .commercial-project-card p { margin-bottom: 24px; }
+  .commercial-project-card__button { margin-top: 20px; }
+  .unavailable-page__content { width: min(calc(100% - 32px), 520px); padding: 80px 0 100px; }
+  .unavailable-page__content h1 { font-size: 30px; }
+  .unavailable-page__content p { font-size: 15px; }
+}
+
 /* Global Reset */
 *,
 *::before,

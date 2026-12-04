@@ -316,7 +316,7 @@ export default function AboutUsPage() {
               dream residential project in Surat, partner with the experts who
               have been building trust since 1986.
             </p>
-            <Link className="btn-primary about-cta__button" to="/home#contact">
+            <Link className="btn-primary about-cta__button" to="/contact">
               Make An Appointment
             </Link>
           </div>
