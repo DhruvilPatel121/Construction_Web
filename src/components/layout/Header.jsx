@@ -6,7 +6,6 @@ import skylineIcon from "../../assets/images/skyline.png";
 import constructionIcon from "../../assets/images/construction-site.png";
 import residentialIcon from "../../assets/images/residential.png";
 import landIcon from "../../assets/images/land.png";
-import megaphoneIcon from "../../assets/images/megaphone.png";
 import bannerThumb from "../../assets/images/04.jpg";
 
 
@@ -21,25 +20,19 @@ const megaMenuProjects = [
     title: "Industrial Construction",
     desc: "We specialize in high-stakes industrial infrastructure, delivering robust distillery units and specialized manufacturing facilities designed.",
     icon: constructionIcon,
-    href: "/not-implemented/industrial-construction",
+    href: "/industrial-construction",
   },
   {
     title: "Residential",
     desc: "We craft premium living environments that prioritize superior craftsmanship for generations to come in the heart of Surat.",
     icon: residentialIcon,
-    href: "/not-implemented/residential",
+    href: "/residential",
   },
   {
     title: "Developer",
     desc: "As a visionary developer established in 1986, we handle everything from raw land transformation to the delivery of commercial hubs.",
     icon: landIcon,
     href: "/developer",
-  },
-  {
-    title: "Ongoing",
-    desc: "Explore our upcoming landmark developments that will define the future of Gujarat’s skyline through innovative civil engineering.",
-    icon: megaphoneIcon,
-    href: "/not-implemented/ongoing",
   },
 ];
 
@@ -135,14 +128,13 @@ const drawerMenu = [
     children: [
       {
         label: "Industrial Construction",
-        href: "/not-implemented/industrial-construction",
+        href: "/industrial-construction",
       },
       {
         label: "Commercial & Institutional",
         href: "/commercial-institutional",
       },
-      { label: "Residential", href: "/not-implemented/residential" },
-      { label: "Ongoing", href: "/not-implemented/ongoing" },
+      { label: "Residential", href: "/residential" },
       { label: "Developer", href: "/developer" },
     ],
   },

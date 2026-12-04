@@ -26,10 +26,9 @@ import ntmImage from '../assets/images/commercial/ntm.jpg'
 
 const categories = [
   { label: 'Commercial & Institutional', href: '/commercial-institutional', current: true },
-  { label: 'Industrial Construction', href: '/not-implemented/industrial-construction' },
-  { label: 'Residential', href: '/not-implemented/residential' },
+  { label: 'Industrial Construction', href: '/industrial-construction' },
+  { label: 'Residential', href: '/residential' },
   { label: 'Developer', href: '/not-implemented/developer' },
-  { label: 'Ongoing', href: '/not-implemented/ongoing' },
 ]
 
 const projects = [
@@ -56,7 +55,9 @@ const projects = [
 
 export function ProjectCard({ project, category = 'Commercial & Institutional' }) {
   const [title, desc, image, slug] = project
-  const href = `/not-implemented/projects/${slug}`
+  const href = slug === 'nirali-cancer-hospital'
+    ? `/projects/${slug}`
+    : `/not-implemented/projects/${slug}`
 
   return (
     <article className="commercial-project-card">

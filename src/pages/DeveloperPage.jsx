@@ -12,10 +12,9 @@ import lavanayaImage from '../assets/images/developer/lavanaya.png'
 
 const categories = [
   { label: 'Commercial & Institutional', href: '/commercial-institutional' },
-  { label: 'Industrial Construction', href: '/not-implemented/industrial-construction' },
-  { label: 'Residential', href: '/not-implemented/residential' },
+  { label: 'Industrial Construction', href: '/industrial-construction' },
+  { label: 'Residential', href: '/residential' },
   { label: 'Developer', href: '/developer', current: true },
-  { label: 'Ongoing', href: '/not-implemented/ongoing' },
 ]
 
 const projects = [
